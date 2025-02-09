@@ -1,0 +1,4 @@
+Task,Phase,Owner,Status
+Pre-Flight Backup,Phase 1,Eng. Waleed Hassan,Done
+Run configs/core-hsrp-v2-redundancy.cfg,Phase 2,Eng. Waleed Hassan,Done
+Post-Change Verification,Phase 3,Eng. Waleed Hassan,Done
